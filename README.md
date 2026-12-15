@@ -49,4 +49,12 @@ Midagi uut ei olnud.
 
 ## Nädal 8–9
 
-Failidega töötamine.
+Failidega töötamine, ei oska siin midagi kindlat välja tuua. Varasemalt olen failide lugemist ja töötlemist teinud, aga need käsud lähevad alati meelest ning igakord kui on vaja olnud pean uuesti meelde tulemata.
+
+## Nädal 10-11
+
+Ei olnud midagi uut. Andmebaasidega tegelen igapäevaselt tööl, peamiselt Oracle ja MSSQL, aga üldised põhimõtted on samad.
+
+## Nädal 12-15
+
+Tegin korrektselt kõik läbi kuna nädal 12 juures avastasin nõude, et kõik kood peab olema üles laetud GitHub-i.
